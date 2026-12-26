@@ -68,3 +68,7 @@ Non-Linux systems exit with an explanation. Empty output may mean there are no m
 Read [contributing](CONTRIBUTING.md) before changing the app, and [security/privacy](SECURITY.md) before supplying private data. Use synthetic fixtures for tests. No telemetry, paid API key, or account is required by the app itself. Dependencies, when present, are stated in Requirements.
 
 [MIT license](LICENSE), copyright 2026 netcodermike.
+
+## --no-owners
+
+Inspect local Linux socket tables with optional owner details. Skip process enumeration for a more private view.
